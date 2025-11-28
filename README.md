@@ -18,6 +18,20 @@ A simple, flexible salary calculator built to help users estimate net earnings b
    cd Salary-calculator
    ```
 
+2. **Install Dependencies:**
+   ```bash
+   # Example for Node.js projects (edit if your stack differs)
+   npm install
+   ```
+
+3. **Run the Application:**
+   ```bash
+   npm start
+   ```
+
+4. **Access:**
+   - Open [http://localhost:3000](http://localhost:3000) in your browser.
+
 ## Usage 📊
 
 - Enter your gross salary in the input field.
